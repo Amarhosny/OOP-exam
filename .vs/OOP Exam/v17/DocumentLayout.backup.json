@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\answers\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\answers\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\answers\\useranswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\answers\\useranswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\questions\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\questions\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\exam\\final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\exam\\final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\exam\\practical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\exam\\practical.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\questions\\true\u0026false.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\questions\\true\u0026false.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\exam\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\exam\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\questions\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\questions\\questions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|c:\\users\\amarh\\source\\repos\\oop exam\\oop exam\\oop exam.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B0C3845-7298-4E22-BE1A-7BB1732300DC}|OOP Exam\\OOP Exam.csproj|solutionrelative:oop exam\\oop exam.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Mcq.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\Mcq.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Questions\\Mcq.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\Mcq.cs",
+              "RelativeToolTip": "OOP Exam\\Questions\\Mcq.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwEUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:19:42.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Program.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Program.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Program.cs",
+              "RelativeToolTip": "OOP Exam\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:10:48.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Final.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Final.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Exam\\Final.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Final.cs",
+              "RelativeToolTip": "OOP Exam\\Exam\\Final.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:18:05.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Subject.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Subject.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Subject.cs",
+              "RelativeToolTip": "OOP Exam\\Subject.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:30:34.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Practical.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Practical.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Exam\\Practical.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Practical.cs",
+              "RelativeToolTip": "OOP Exam\\Exam\\Practical.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:18:21.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "True\u0026False.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\True\u0026False.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Questions\\True\u0026False.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\True\u0026False.cs",
+              "RelativeToolTip": "OOP Exam\\Questions\\True\u0026False.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:20:40.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Answers\\Answer.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Answers\\Answer.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Answers\\Answer.cs",
+              "RelativeToolTip": "OOP Exam\\Answers\\Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:18:41.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Answers\\UserAnswer.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Answers\\UserAnswer.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Answers\\UserAnswer.cs",
+              "RelativeToolTip": "OOP Exam\\Answers\\UserAnswer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T22:07:15.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Exam.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Exam\\Exam.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Exam\\Exam.cs",
+              "RelativeToolTip": "OOP Exam\\Exam\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:17:51.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Questions.cs",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\Questions.cs",
+              "RelativeDocumentMoniker": "OOP Exam\\Questions\\Questions.cs",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\Questions\\Questions.cs",
+              "RelativeToolTip": "OOP Exam\\Questions\\Questions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:19:59.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OOP Exam.csproj",
+              "DocumentMoniker": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\OOP Exam.csproj",
+              "RelativeDocumentMoniker": "OOP Exam\\OOP Exam.csproj",
+              "ToolTip": "C:\\Users\\amarh\\source\\repos\\OOP Exam\\OOP Exam\\OOP Exam.csproj",
+              "RelativeToolTip": "OOP Exam\\OOP Exam.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T21:19:02.663Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
